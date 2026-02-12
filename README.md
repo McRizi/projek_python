@@ -247,4 +247,3 @@ Dengan ini, program sudah **lengkap memuat keempat pilar OOP**.
 
 ---
 
-👉 Mau saya tunjukkan **contoh simulasi interaksi di terminal** (misalnya menambah `PriorityTask` dan `RecurringTask`) supaya kamu bisa lihat hasil output nyata saat program dijalankan?

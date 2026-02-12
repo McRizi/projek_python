@@ -1,0 +1,19 @@
+{
+    "name": "Rizi",
+    "tasks": [
+        {
+            "title": "bunuh tio",
+            "completed": false,
+            "deadline": "20 februari 2026",
+            "type": "Task",
+            "extra": null
+        },
+        {
+            "title": "buat asset",
+            "completed": false,
+            "deadline": "1 april 2026",
+            "type": "PriorityTask",
+            "extra": "High"
+        }
+    ]
+}
